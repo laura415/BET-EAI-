@@ -1,0 +1,152 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ background: #161c24;
+  color: #294973
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.container {
+  background: white;
+  border-radius: 15px;
+  width: 450px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  padding: 20px 30px;
+}
+
+header h1 {
+  text-align: center;
+  color: #4a148c;
+  margin-bottom: 8px;
+  font-size: 1.8em;
+}
+
+.promo {
+  text-align: center;
+  background: #db8009;
+  color: white;
+  padding: 8px 10px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.game-section {
+  text-align: center;
+}
+
+.balance-area {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  font-weight: bold;
+}
+
+.balance-area button {
+  background: #c97506;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.balance-area button:hover {
+  background: #d9881e;
+}
+
+.reels-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 90px);
+  grid-gap: 10px;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.reel {
+  font-size: 60px;
+  width: 90px;
+  height: 90px;
+  line-height: 90px;
+  background: #ede7f6;
+  border: 4px solid #4a148c;
+  border-radius: 15px;
+  user-select: none;
+  text-align: center;
+
+}
+
+.bet-area {
+  margin-bottom: 18px;
+}
+
+#bet {
+  width: 100px;
+  padding: 8px 10px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 2px solid #8c5c14;
+  text-align: center;
+}
+
+#spinBtn {
+  background: #9a4e1b;
+  color: white;
+  border: none;
+  padding: 14px 32px;
+  font-size: 18px;
+  font-weight: 700;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#spinBtn:hover:not(:disabled) {
+  background: #aa6924;
+}
+
+#spinBtn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+#message {
+  margin-top: 20px;
+  font-size: 1.2em;
+  min-height: 40px;
+  font-weight: 700;
+  color: #aa6924;
+  white-space: pre-line;
+}
+
+.stats {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #aa6924;
+  font-weight: 600;
+}
+
+.stats p {
+  margin: 6px 0;
+}
+
+.educacao {
+  margin-top: 25px;
+  background: #aa6924;
+  padding: 15px;
+  border-radius: 12px;
+  font-size: 14px;
+  color: #aa6924;
+  line-height: 1.5;
+}
